@@ -21,7 +21,7 @@ GET `/songs/:song_id`
 GET `/users/:user_id`
 - The user can see their records they have played and see the details by clicking one from the records.
 - The user can also click on the delete button that is on the each record and delete the score from their records.
-- The user can post/read/edit/delete a review on the score (only the author of the review can edit and the the record holder and the author of the review can delete the review.)
+- The user can post/read/edit/delete a comment on the score (only the author of the comment can edit and the the record holder and the author of the comment can delete the comment.)
 
 ## Search(Bonus)
 GET `/songs/:search_word`
