@@ -1,9 +1,9 @@
 [Wireframe Link](https://drive.google.com/file/d/1RcUDQqLlZ0SK43qs4uDG0rb9L-TKr7xE/view?usp=sharing)
-# GET `/signup`
+## GET `/signup`
 ![image](https://user-images.githubusercontent.com/44665024/162986705-e4a8f6b8-590f-400b-871c-bbc234040256.png)
 
 
-# GET `/login`
+## GET `/login`
 ![image](https://user-images.githubusercontent.com/44665024/162986626-05d18ad0-3452-4451-a88c-22a85e66dd5b.png)
 
 ## GET `/songs`
