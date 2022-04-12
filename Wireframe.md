@@ -7,27 +7,27 @@
 ![image](https://user-images.githubusercontent.com/44665024/162986626-05d18ad0-3452-4451-a88c-22a85e66dd5b.png)
 
 ## GET `/songs`
-![image](https://user-images.githubusercontent.com/44665024/162860115-1272c7a4-ecc6-4d32-a0c2-f9b0408bbeae.png)
+![image](https://user-images.githubusercontent.com/44665024/162999216-645e9e53-134a-4b58-997e-d606651b6ee2.png)
 
 ## GET `/songs/:songId`
 During the game
 
-![image](https://user-images.githubusercontent.com/44665024/162860155-60940922-db69-44d2-9602-74761fb71699.png)
+![image](https://user-images.githubusercontent.com/44665024/162999614-a78d2494-4f30-4cd9-abbe-6fa353e2039f.png)
+
 
 After the game
 
-![image](https://user-images.githubusercontent.com/44665024/162984208-45ac0a42-7a38-4c4c-a0cf-3dbabed298dc.png)
+![image](https://user-images.githubusercontent.com/44665024/162999411-c36a41fd-4c2e-48b9-a31d-52bd0f7703c8.png)
 
 ## GET `/users/:userId`
 
 User profile
 
-![image](https://user-images.githubusercontent.com/44665024/162864540-b3aa0c60-1fb0-4c59-943d-4dae41e3e570.png)
+![image](https://user-images.githubusercontent.com/44665024/162999767-f2816bc2-b7be-4cf8-990e-937720b47859.png)
 
 User's Records
 
-![image](https://user-images.githubusercontent.com/44665024/162864640-bbb6aa1b-3982-49c2-948d-4149277160a8.png)
+![image](https://user-images.githubusercontent.com/44665024/162999822-9c045441-9dd9-4ba0-86b2-35013e54fd02.png)
 
 ## GET `/ranking/:songId`
-![image](https://user-images.githubusercontent.com/44665024/162869300-c40bf69b-a1e1-4413-a0ca-fa8c26ff197c.png)
-
+![image](https://user-images.githubusercontent.com/44665024/162999866-f80d3e22-9b3e-4c3c-bcfb-6d772ae2bc46.png)
