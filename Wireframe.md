@@ -6,10 +6,10 @@
 ## GET `/login`
 ![image](https://user-images.githubusercontent.com/44665024/162986626-05d18ad0-3452-4451-a88c-22a85e66dd5b.png)
 
-## GET `/songs`
+## GET `/quotes`
 ![image](https://user-images.githubusercontent.com/44665024/162999216-645e9e53-134a-4b58-997e-d606651b6ee2.png)
 
-## GET `/songs/:songId`
+## GET `/quotes/:quoteId`
 During the game
 
 ![image](https://user-images.githubusercontent.com/44665024/162999614-a78d2494-4f30-4cd9-abbe-6fa353e2039f.png)
@@ -29,5 +29,5 @@ User's Records
 
 ![image](https://user-images.githubusercontent.com/44665024/162999822-9c045441-9dd9-4ba0-86b2-35013e54fd02.png)
 
-## GET `/ranking/:songId`
+## GET `/ranking/:quoteId`
 ![image](https://user-images.githubusercontent.com/44665024/162999866-f80d3e22-9b3e-4c3c-bcfb-6d772ae2bc46.png)
