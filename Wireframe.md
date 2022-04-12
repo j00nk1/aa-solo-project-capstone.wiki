@@ -1,4 +1,11 @@
 [Wireframe Link](https://drive.google.com/file/d/1RcUDQqLlZ0SK43qs4uDG0rb9L-TKr7xE/view?usp=sharing)
+# GET `/signup`
+![image](https://user-images.githubusercontent.com/44665024/162986705-e4a8f6b8-590f-400b-871c-bbc234040256.png)
+
+
+# GET `/login`
+![image](https://user-images.githubusercontent.com/44665024/162986626-05d18ad0-3452-4451-a88c-22a85e66dd5b.png)
+
 ## GET `/songs`
 ![image](https://user-images.githubusercontent.com/44665024/162860115-1272c7a4-ecc6-4d32-a0c2-f9b0408bbeae.png)
 
@@ -9,7 +16,7 @@ During the game
 
 After the game
 
-![image](https://user-images.githubusercontent.com/44665024/162860201-20aed76f-fff8-4420-82b1-da1834e274e0.png)
+![image](https://user-images.githubusercontent.com/44665024/162984208-45ac0a42-7a38-4c4c-a0cf-3dbabed298dc.png)
 
 ## GET `/users/:userId`
 
