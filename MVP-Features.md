@@ -28,3 +28,4 @@
 ## Rankings(Bonus)
 **READ**
 - Can see top 10 scores of the specific song
+- Score = WMP * accuracy(%)
