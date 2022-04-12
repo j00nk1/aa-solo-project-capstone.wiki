@@ -23,9 +23,9 @@
 
 ## Search(Bonus)
 **READ**
-- Can search the songs from the database
+- Can search the quotes from the database
 
 ## Rankings(Bonus)
 **READ**
-- Can see top 10 scores of the specific song
+- Can see top 10 scores of the specific quote
 - Score = WMP * accuracy(%)
