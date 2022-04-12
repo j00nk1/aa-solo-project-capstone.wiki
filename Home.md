@@ -1,2 +1,2 @@
-Welcome to the quotes-typing's wiki!
+Welcome to the quote-typing's wiki!
 
