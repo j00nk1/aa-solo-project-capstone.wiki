@@ -1,2 +1,2 @@
-Welcome to the lyric-typing's wiki!
+Welcome to the quotes-typing's wiki!
 
