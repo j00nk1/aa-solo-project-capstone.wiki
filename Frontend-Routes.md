@@ -28,6 +28,6 @@ GET `/songs/:search_word`
 - The user can search the songs/artist
 
 ## Rankings(Bonus)
-GET `/songs/:song_id/rankings`
+GET `/rankings/:song_id/`
 - The user can see top 10 scores of the specific song
 
